@@ -1,4 +1,9 @@
-# 🎁 Cagnotte de Noël
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-fr-dark.png">
+    <img src="docs/images/banner-fr.png" alt="🎁 Cagnotte de Noël — qui doit combien à qui pour les cadeaux de Noël, avec des cadeaux invisibles pour leurs destinataires" width="100%">
+  </picture>
+</h1>
 
 [English](README.md) · **Français** · [Español](README.es.md)
 
@@ -12,6 +17,16 @@ Les applis de partage de dépenses ne savent pas cacher une dépense à une part
 - L'appli calcule qui doit quoi. Un cadeau, son prix et ses participants sont invisibles pour ses destinataires.
 
 L'interface existe en français, anglais et espagnol. Pas de compte, pas d'e-mail, pas de pistage, aucune dépendance.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/hidden-gifts-fr-dark.png">
+  <img src="docs/images/hidden-gifts-fr.png" alt="Marc voit l'écharpe en cachemire qu'il a achetée pour Claire, et qui participe ; l'écran de Claire n'en montre aucune trace" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screens-fr-dark.png">
+  <img src="docs/images/screens-fr.png" alt="Trois écrans : la liste des cadeaux avec les participations, l'ajout d'un cadeau caché à certaines personnes, et qui doit quoi à qui" width="100%">
+</picture>
 
 ## Lancer
 

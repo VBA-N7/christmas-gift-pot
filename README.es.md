@@ -1,4 +1,9 @@
-# 🎁 Bote de Navidad
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-es-dark.png">
+    <img src="docs/images/banner-es.png" alt="🎁 Bote de Navidad — quién debe cuánto a quién por los regalos de Navidad, con regalos invisibles para sus destinatarios" width="100%">
+  </picture>
+</h1>
 
 [English](README.md) · [Français](README.fr.md) · **Español**
 
@@ -12,6 +17,16 @@ Las aplicaciones para repartir gastos no saben ocultar un gasto a una parte del 
 - La aplicación calcula quién debe qué. Un regalo, su precio y sus participantes son invisibles para sus destinatarios.
 
 La interfaz está disponible en español, inglés y francés. Sin cuentas, sin correo electrónico, sin rastreo y sin dependencias.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/hidden-gifts-es-dark.png">
+  <img src="docs/images/hidden-gifts-es.png" alt="Marc ve la bufanda de cachemira que ha comprado para Claire, y quién participa; en la pantalla de Claire no hay ni rastro de ella" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screens-es-dark.png">
+  <img src="docs/images/screens-es.png" alt="Tres pantallas: la lista de regalos con las participaciones, añadir un regalo oculto a ciertas personas, y quién debe qué a quién" width="100%">
+</picture>
 
 ## Ponerlo en marcha
 
