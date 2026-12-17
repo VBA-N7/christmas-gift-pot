@@ -1,4 +1,9 @@
-# 🎁 Christmas Gift Pot
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-en-dark.png">
+    <img src="docs/images/banner-en.png" alt="🎁 Christmas Gift Pot — who owes what for the family's Christmas gifts, and the people a gift is for never see it" width="100%">
+  </picture>
+</h1>
 
 **English** · [Français](README.fr.md) · [Español](README.es.md)
 
@@ -12,6 +17,16 @@ Classic expense splitters cannot hide an expense from part of the group. This on
 - The app works out who owes what. A gift, its price and its contributors are invisible to its recipients.
 
 The interface is available in English, French and Spanish. No account, no email, no tracking, no dependency.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/hidden-gifts-en-dark.png">
+  <img src="docs/images/hidden-gifts-en.png" alt="Marc sees the cashmere scarf he bought for Claire, and who chips in; Claire's screen shows no trace of it" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screens-en-dark.png">
+  <img src="docs/images/screens-en.png" alt="Three screens: the gift list with contributions, adding a gift hidden from chosen people, and the who-owes-whom balance" width="100%">
+</picture>
 
 ## Run it
 
