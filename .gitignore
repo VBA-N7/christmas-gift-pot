@@ -1,0 +1,11 @@
+# Données locales
+data/
+backups/
+*.db
+*.db-shm
+*.db-wal
+node_modules/
+.env
+
+# Déploiement personnel (domaine, serveur, chemins) : ne va pas dans le dépôt public
+deploy/rpi5/

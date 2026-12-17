@@ -1,0 +1,26 @@
+# Example: running behind SWAG (https://docs.linuxserver.io/general/swag/) on a home server.
+# From the repository root:  docker compose -f deploy/swag-example/docker-compose.yml up -d --build
+#
+# Replace `swag_network` with the Docker network your SWAG container is attached to
+# (docker inspect swag --format '{{range $k, $v := .NetworkSettings.Networks}}{{$k}} {{end}}').
+name: noel
+
+services:
+  app:
+    # Path relative to this file: the repository root
+    build: ../..
+    image: noel:latest
+    container_name: noel
+    restart: unless-stopped
+    volumes:
+      - data:/data
+    # No published port: SWAG reaches the container over the shared network
+    networks:
+      - swag_network
+
+networks:
+  swag_network:
+    external: true
+
+volumes:
+  data:

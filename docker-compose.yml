@@ -1,0 +1,10 @@
+services:
+  noel:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - noel-data:/data
+    restart: unless-stopped
+volumes:
+  noel-data:

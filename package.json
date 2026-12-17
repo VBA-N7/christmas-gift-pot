@@ -1,0 +1,11 @@
+{
+  "name": "christmas-gift-pot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Who owes what to whom for the family's Christmas gifts — where the people a gift is for never see it",
+  "license": "MIT",
+  "repository": "github:VBA-N7/christmas-gift-pot",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=23.4" }
+}
